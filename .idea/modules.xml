@@ -2,11 +2,13 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/Ciclos/Ciclos.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/Ciclos/Ciclos.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/CursoJava.iml" filepath="$PROJECT_DIR$/.idea/CursoJava.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ManejoConsola/ManejoConsola.iml" filepath="$PROJECT_DIR$/ManejoConsola/ManejoConsola.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Operadores/Operadores.iml" filepath="$PROJECT_DIR$/Operadores/Operadores.iml" />
-      <module fileurl="file://$PROJECT_DIR$/SentenciasdeDecision/SentenciasdeDecision.iml" filepath="$PROJECT_DIR$/SentenciasdeDecision/SentenciasdeDecision.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Variables_Cadenas/Variables_Cadenas.iml" filepath="$PROJECT_DIR$/Variables_Cadenas/Variables_Cadenas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/CursoJavaActividades.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/CursoJavaActividades.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/ManejoConsola/ManejoConsola.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/ManejoConsola/ManejoConsola.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/Operadores/Operadores.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/Operadores/Operadores.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/SentenciasdeDecision/SentenciasdeDecision.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/SentenciasdeDecision/SentenciasdeDecision.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CursoJavaActividades/Variables_Cadenas/Variables_Cadenas.iml" filepath="$PROJECT_DIR$/CursoJavaActividades/Variables_Cadenas/Variables_Cadenas.iml" />
     </modules>
   </component>
 </project>
