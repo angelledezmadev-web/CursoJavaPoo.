@@ -10,7 +10,7 @@ public class VariablesJava {
         boolean activo = true; // false;
         char letra = 'A';
 
-        float decimal = 20.5; //similar a double pero limitada a 32bits
+        float decimal = 25.6f; //similar a double pero limitada a 32bits
         byte ochosbits = 5;
         short diescieisbits = 16;
         long sesentayCuatroBits = 64;
