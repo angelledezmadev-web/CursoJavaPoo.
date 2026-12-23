@@ -24,6 +24,19 @@ public class VariablesJava {
         Scanner sc = new Scanner(System.in); //instancia creada a partir de una clase definida
 
 
+        //TIPO DE DATO "VAR" PARA TODOS LOS TIPOS QUE INFIERE EL TIPO DE DATO
+
+        var segNombre = "Pablo";
+
+        //esta mal declararlo null porque da error y no sabe de tipo de dato inferir
+        //var numero = null;
+
+        //y se debe de declarar en su misma linea de trabajo
+        /*var casa;
+        casa = "FEa";*/
+
+
+
 
 
 
