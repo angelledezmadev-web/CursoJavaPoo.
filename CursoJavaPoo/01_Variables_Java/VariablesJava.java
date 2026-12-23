@@ -17,7 +17,7 @@ public class VariablesJava {
 
 
         // DATOS DE REFERENCIA QUE APUNTAN A OBJETOS EN MEMORIA
-        //tambien funciones , cadenas , metodos arreglos , objetos
+        //tambien funciones , cadenas , metodos arreglos , objetoss
 
         String nombre = "Ledezma";  //Para textos
         int[] numeros ={1,2,3};  //coleccion indexada de elementos del mismo tipo
