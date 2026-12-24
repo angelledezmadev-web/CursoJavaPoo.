@@ -25,8 +25,8 @@ public class Manejo_Cadenas {
 
 
         var nombres = "hola mundo mexioc lisdi y quedaidadnak";
-        var numCaracte = nombres.length();
-        System.out.println(numCaracte);
+        var numCaracter = nombres.length();
+        System.out.println("CAracteres de nombres "+ numCaracter);
 
 
         var pais = "Paises Bajos";
