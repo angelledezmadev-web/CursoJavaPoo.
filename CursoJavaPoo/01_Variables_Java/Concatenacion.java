@@ -11,5 +11,13 @@ public class Concatenacion {
 
         System.out.println("numerosUnidos = " + numerosUnidos);
 
+        //CONCATENACION DE STRINGS
+
+        String nombre = "mario";
+        String apellido = "Ledezma";
+
+        System.out.println(nombre + " " + apellido);
+
+
     }
 }
