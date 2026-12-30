@@ -6,6 +6,7 @@
       <sourceFolder url="file://$MODULE_DIR$/CursoJavaPoo/00_Proyectos_Java" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/CursoJavaPoo/01_Variables_Java" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/CursoJavaPoo/02_Manejo_Consola" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/CursoJavaPoo/03_Sentencias_Decision" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
